@@ -3,7 +3,7 @@ import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 
-const MODEL='./assets/hex-dumbbell.glb';
+const MODEL=import.meta.env.BASE_URL+'assets/hex-dumbbell.glb';
 export async function mountPremiumHero(host){
   const stage=host.querySelector('.premium-stage');
   const motion=matchMedia('(prefers-reduced-motion: reduce)');
@@ -50,9 +50,9 @@ export async function mountPremiumHero(host){
   let visible=true,raf=0,previous=0,elapsed=0,slowFrames=0,still=false,disposed=false;
   const mouse=new THREE.Vector2(),target=new THREE.Vector2();
   function theme(){const dark=document.documentElement.dataset.theme==='black';
-    scene.environmentIntensity=dark?.84:1.2;
-    key.intensity=dark?3.5:3.1;fill.intensity=dark?.8:1.35;rim.intensity=dark?3.7:2;
-    rim.color.set(dark?0xc4ed82:0xffffff);ground.material.opacity=dark?.42:.23;
+    scene.environmentIntensity=dark ? 0.84 : 1.2;
+    key.intensity=dark?3.5:3.1;fill.intensity=dark ? 0.8 : 1.35;rim.intensity=dark?3.7:2;
+    rim.color.set(dark?0xc4ed82:0xffffff);ground.material.opacity=dark ? 0.42 : 0.23;
     renderer.toneMappingExposure=dark?1.03:1.16;
   }
   function draw(delta=0){if(disposed)return;
