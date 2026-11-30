@@ -15,7 +15,7 @@ For a local production build: npm run build, then npm run preview.
 Innerscene Hex Weight – Dumbbell (CC0 1.0, commercial use allowed, no attribution required):
 https://www.innerscene.com/tools/library/3d-parts/hex-weight-dumbbell-32966c1b
 Source download: https://www.innerscene.com/api/library/hex-weight-dumbbell-32966c1b/download
-Provider states 172 KB, about 5k triangles, embedded PBR materials and real-world scale. Download script verifies GLB signature, version and byte length. The binary has not been downloaded in this environment; source content and render quality are not verified. No paid assets.
+Provider states 172 KB, about 5k triangles, embedded PBR materials and real-world scale. Download script verifies GLB signature, version and byte length. The setup script stores the binary at public/assets/hex-dumbbell.glb so Vite copies it to the build output. The binary has not been downloaded in this environment; source content and render quality are not verified. No paid assets.
 Three.js (MIT) via npm; procedural room environment from Three.js.
 
 ## Implementation
